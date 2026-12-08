@@ -12,7 +12,7 @@ sidebar_label: 'Release notes'
 
 ## 26
 
-### 2.0.1
+### 2.1.0
 
 Requires matching ACS Continuous task 26.0.3.
 
