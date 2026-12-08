@@ -1,9 +1,9 @@
 ---
 slug: '/'
-sidebar_label: 'Continuous Task Controller'
+sidebar_label: 'Kubernetes Continuous Task Controller'
 ---
 
-# Continuous Task Controller
+# Kubernetes Continuous Task Controller
 
 A Kubernetes Job is a piece of data, and the Kubernetes Job controller is the code that acts on it.
 
