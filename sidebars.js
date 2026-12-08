@@ -3,7 +3,7 @@ module.exports = {
     'index',
     'release-notes',
     'custom-resource-definition',
-    'custome-resource',
+    'custom-resource',
 	'installation',
 	'continuous-task',
  ],
